@@ -8,3 +8,7 @@ Los Métodos en la clase de _Fracciones_
 * decimal(): devuelve el resultado de la fracción haciendo la division de entre el numerator y el denominator.
 * getNumerator() : devuelve el numerator de la fracción.
 * getDenominator() : devuelve el denominator de la fracción.
+### Mejora
+***
+isPropia(): método que devuelve un boolean que nos indica si el numerador es menor que le denominador.
+
