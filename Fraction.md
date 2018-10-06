@@ -11,5 +11,5 @@ Los Métodos en la clase de _Fracciones_
 ### Mejora
 ***
 * isPropia(): método que devuelve un boolean que nos indica si el numerador es menor que el denominador.
-* compare(): método que devuelve true si el numerador es menor que el denominador.
+* compare(): método que compare dos fracciones y devuelva true si son iguales y false si no lo son.
 
